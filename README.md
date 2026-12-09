@@ -14,7 +14,7 @@ AI 에이전트 시대의 개발방법론(SDD, 하네스 엔지니어링, TDD·�
 - [AI Agent 시대의 소프트웨어 개발방법론: 2026년 11월 재점검](ai-development/2026-11-ai-agent-era-dev-methodology.md) (2026-11-05)
 - [도메인·설계 맥락을 축적하는 LLM Wiki 도입 제안](ai-development/2026-11-llm-wiki-proposal.md) (2026-11-12)
 - [Opus 5.5 기준 하네스 개선 가이드](ai-development/2026-11-opus-5-5-harness-improvement-guide.md) (2026-11-13, v1.1 2026-11-13)
-- [에이전트를 작게 쓰지 않기 위한 위임 도구 제안](ai-development/2026-12-agent-delegation-ambition-proposal.md) (2026-12-09)
+- [에이전트를 작게 쓰지 않기 위한 위임 도구 제안](ai-development/2026-12-agent-delegation-ambition-proposal.md) (2026-12-09, v1.1 2026-12-09)
 
 ## Spring Batch
 
