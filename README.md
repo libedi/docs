@@ -16,7 +16,7 @@ AI 에이전트 시대의 개발방법론(SDD, 하네스 엔지니어링, TDD·�
 - [Opus 5.5 기준 하네스 개선 가이드](ai-development/2026-11-opus-5-5-harness-improvement-guide.md) (2026-11-13, v1.1 2026-11-13)
 - [에이전트를 작게 쓰지 않기 위한 위임 도구 제안](ai-development/2026-12-agent-delegation-ambition-proposal.md) (2026-12-09, v1.2 2026-12-09)
 - [DB MCP 서버의 Spring AI 2.1.1 업그레이드와 Kiro 호환성 검토](ai-development/2026-12-spring-ai-db-mcp-upgrade.md) (2026-12-22)
-- [Opus 5.6 전환에 대비한 하네스 수정 제안](ai-development/2026-12-opus-5-6-harness-migration-proposal.md) (2026-12-24, v2.0 2026-12-24)
+- [Opus 5.6 전환에 대비한 하네스 수정 제안](ai-development/2026-12-opus-5-6-harness-migration-proposal.md) (2026-12-24, v2.1 2026-12-24)
 
 ## Spring Batch
 
